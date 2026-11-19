@@ -1,12 +1,12 @@
+
 # Cards are ints: 2-10, J=11, Q=12, K=13, A=14
 # If Ace return 11, otherwise return the card value capped at 10
-
 def cardValue(card):
     if card == 14:
         return 11
     return min(card, 10)
 
-
+# Converts the label of the card to its int value
 def labelToCard(label):
     rank = label[:-1]
     if rank == "A":
@@ -88,8 +88,6 @@ def advisor(playerCards, dealerUpCard):
                 move = "Split"
             else: move = "Hit"          
 
-
-
     # Logic for soft totals
     elif soft:
         if total >= 19: move = "Stand"
@@ -116,8 +114,6 @@ def advisor(playerCards, dealerUpCard):
             if dealerTotal in [5, 6]:
                 move = "Double Down"
             else: move = "Hit"
-
-
 
     # Logic for hard totals
     else:
