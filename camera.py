@@ -1,4 +1,3 @@
-#Needs to be converted to OOP
 import cv2
 
 # Class to handle camera operations, called in app.py to load and read from the camera

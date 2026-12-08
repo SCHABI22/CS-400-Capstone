@@ -25,8 +25,6 @@ def run(frame):
 			return None
 		return total, dealerTotal, move
 
-running = True
-
 # Main function to run the advisor in a loop and keep a live feed of the camera with labels running. 
 # Press 'q' to quit the program.
 def main() -> None:

@@ -26,8 +26,3 @@ def detectCardsLabeled(image, confidence=0.5):
         if name not in side:
             side.append(name)
     return playerCards, dealerCards, result.plot()
-
-# Inputs image and returns the player and dealer cards detected
-def detectCards(image, confidence=0.5):
-    playerCards, dealerCards, _ = detectCardsLabeled(image, confidence)
-    return playerCards, dealerCards
