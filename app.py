@@ -1,8 +1,6 @@
-from unittest import result
-
 import cv2
 from BlackjackAdvisor.BlackjackAdvisor import advisor, labelToCard
-from PlayingCardsDetection.infer import detectCards, detectCardsLabeled
+from PlayingCardsDetection.infer import detectCardsLabeled
 from camera import Camera
 
 # Function to run the advisor on a single frame, returns the player and dealer totals and the recommended move
