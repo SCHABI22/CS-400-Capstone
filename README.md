@@ -1,9 +1,12 @@
 # Real-time Blackjack Advisor Using YOLOv8 Image Detection on Playing Cards
 Wabash College CS-400 Senior Capstone. A real-time blackjack advisor that uses a webcam and a
 YOLOv8 object-detection model to recognize the player's and dealer's cards, then recommends the
-best move based on basic strategy for a single deck.
+best move based on basic strategy for a single deck. 
 
-<!-- Placeholder for demo image & confidence graph -->
+<p>
+  <img src="images/Example.png" alt="Example Image" width="48%">
+  <img src="images/BestptResults.png" alt="Best.pt Results Graphs" width="48%">
+</p>
 
 ## Features
 - Live webcam card detection (52 classes) with YOLOv8
