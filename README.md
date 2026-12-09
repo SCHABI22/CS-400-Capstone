@@ -4,7 +4,7 @@ YOLOv8 object-detection model to recognize the player's and dealer's cards, then
 best move based on basic strategy for a single deck. 
 
 <p>
-  <img src="images/Example.png" alt="Example Image" width="48%">
+  <img src="images/Example.PNG" alt="Example Image" width="48%">
   <img src="images/BestptResults.png" alt="Best.pt Results Graphs" width="48%">
 </p>
 
