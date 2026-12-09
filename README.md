@@ -16,6 +16,19 @@ best move based on basic strategy for a single deck.
 5. `app.py` draws the labels and the recommendation on the live feed for the user. 
 
 ## Project Structure 
+```
+├── app.py                         # Entry point
+├── camera.py                      # Webcam wrapper
+├── BlackjackAdvisor/
+│   └── BlackjackAdvisor.py        # Strategy logic
+├── PlayingCardsDetection/
+│   ├── infer.py                   # Model inference
+│   ├── train.py                   # Training script
+│   ├── export_dataset.py          # Label Studio -> YOLO dataset
+│   ├── data_config/playing_cards.yaml
+│   └── runs/playing_cards/weights/best.pt   # Trained model
+└── requirements.txt
+```
 
 ## Requirements (as of December 2026)
 - Windows 10/11 (camera uses DirectShow to help frame rate)
@@ -33,7 +46,7 @@ pip install -r requirements.txt
 ```
 
 ## Usage
-powershell - python app.py
+```powershell - python app.py```
 - Place player cards on left half of frame, dealer cards on right half of frame. 
 - The recommended move appears on the user screen and in the terminal.
 - To close press 'q' instruction also given in terminal at startup
@@ -47,10 +60,10 @@ powershell - python app.py
 3. Open http://localhost:8080, create an **Object Detection with Bounding Boxes** project, and add the 52 labels exactly as listed in `PlayingCardsDetection/data_config/playing_cards.yaml` (e.g. `10C`, `AS`, `QH`).
 4. Upload photos of cards, draw labels.
 5. Copy access token, then export: 
-    '''powershell - 
+    ```powershell - 
             $env:LABEL_STUDIO_TOKEN = "<token>"
-            python PlayingCardsDetection\export_dataset.py <project_id>'''
-6. To run new training data '''python PlayingCardsDetection\train.py'''
+            python PlayingCardsDetection\export_dataset.py <project_id>```
+6. To run new training data ```python PlayingCardsDetection\train.py```
 7. New weights are saved to `PlayingCardsDetection/runs/retrain/weights/best.pt`, infer.py path must be updated to use new weights. 
 
 
