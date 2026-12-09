@@ -11,6 +11,8 @@ if __name__ == "__main__":
     model = YOLO("runs/playing_cards/weights/best.pt") # Load pretrained model with 89% confidence
 
     results = model.train(data=str(DATA_YAML), epochs=150, patience=40, imgsz=1280, batch=8, fliplr=0.0,
-            project=str(HERE / "runs"), name="playing_cards", exist_ok=True)
+            project=str(HERE / "runs"), name="retrain")
     # best weights -> PlayingCardsDetection/runs/playing_cards/weights/best.pt
+    # Training weights create new folder. To run model with them, replace best.pt 
+    # with the path to the new weights file in PlayingCardsDetection/infer.py
     print(results.results_dict)
